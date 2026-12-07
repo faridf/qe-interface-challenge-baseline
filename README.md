@@ -32,3 +32,7 @@ No site data of any kind: no labels, features, predictions, fold files, keys or 
 
 ## Licence
 MIT
+
+## v1.1 code bundle (`bundle/`)
+
+`bundle/` is the exact code bundle attached to the tc-k-random-1 resubmission (qei-repro/1: `repro.toml`, `train.py`, `predict.py`, `common.py`, `requirements.lock`). It runs under the cpu-tabular image's frozen packages (numpy 2.1.3, pandas 2.2.3, scikit-learn 1.5.2; Python 3.12.8). Model: histogram gradient boosting on a kelvin target and on a log10 target, blended 50/50 in kelvin, 5 seeds derived from `QEI_FOLD_SEED`. No data is included. `tools/sim_rerun_v11.py` is the local fold-by-fold harness used to produce the submitted predictions (it needs the board bundle and round inputs, which are not in this repo).
